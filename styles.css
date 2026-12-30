@@ -468,6 +468,8 @@ body.lightbox-open { overflow: hidden; }
   .container { width: min(var(--content), calc(100% - 52px)); }
 }
 @media (max-width: 900px) {
+  .site-header { position: fixed; top: 0; right: 0; left: 0; }
+  .site-header + main { padding-top: 75px; }
   .nav-wrap { height: 74px; }
   .brand { flex-basis: 66px; }
   .nav-logo { width: 66px; height: 66px; }
@@ -496,6 +498,7 @@ body.lightbox-open { overflow: hidden; }
   body { font-size: 15px; }
   body::before { background-position: center, 68% center; }
   .container { width: calc(100% - 40px); }
+  .site-header + main { padding-top: 69px; }
   .nav-wrap { width: calc(100% - 36px); height: 68px; }
   .brand { flex-basis: 60px; }
   .nav-logo { width: 60px; height: 60px; }
