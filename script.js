@@ -108,64 +108,6 @@
   }
 
   const portfolioCards = Array.from(document.querySelectorAll(".portfolio-card[data-category]"));
-  const portfolioGroups = Array.from(document.querySelectorAll(".portfolio-card-group"));
-  const filterButtons = Array.from(document.querySelectorAll("[data-filter]"));
-  const resultCount = document.querySelector(".portfolio-result");
-  const filterTimers = new Map();
-
-  const setPortfolioFilter = (filter) => {
-    let visibleCount = 0;
-    portfolioCards.forEach((card) => {
-      const shouldShow = filter === "all" || card.dataset.category === filter;
-      const pendingTimer = filterTimers.get(card);
-      if (pendingTimer) {
-        window.clearTimeout(pendingTimer);
-        filterTimers.delete(card);
-      }
-
-      if (shouldShow) {
-        visibleCount += 1;
-        const wasHidden = card.hidden;
-        card.hidden = false;
-        if (wasHidden) {
-          card.classList.add("is-filter-hiding");
-          requestAnimationFrame(() => requestAnimationFrame(() => card.classList.remove("is-filter-hiding")));
-        } else {
-          card.classList.remove("is-filter-hiding");
-        }
-        return;
-      }
-
-      if (card.hidden) return;
-      card.classList.add("is-filter-hiding");
-      const timer = window.setTimeout(() => {
-        if (card.classList.contains("is-filter-hiding")) card.hidden = true;
-        filterTimers.delete(card);
-      }, reducedMotionQuery.matches ? 0 : 280);
-      filterTimers.set(card, timer);
-    });
-
-    portfolioGroups.forEach((group) => {
-      const visibleCards = portfolioCards.filter((card) => group.contains(card) && (filter === "all" || card.dataset.category === filter)).length;
-      group.hidden = visibleCards === 0;
-      group.classList.toggle("is-single-project", visibleCards === 1);
-    });
-
-    if (resultCount) {
-      resultCount.textContent = `Showing ${visibleCount} project${visibleCount === 1 ? "" : "s"}`;
-    }
-  };
-
-  filterButtons.forEach((button) => {
-    button.addEventListener("click", () => {
-      filterButtons.forEach((item) => {
-        const isActive = item === button;
-        item.classList.toggle("is-active", isActive);
-        item.setAttribute("aria-pressed", String(isActive));
-      });
-      setPortfolioFilter(button.dataset.filter);
-    });
-  });
 
   const lightbox = document.querySelector("#portfolio-lightbox");
   const lightboxDialog = lightbox?.querySelector(".lightbox-dialog");
