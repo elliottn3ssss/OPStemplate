@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0e0e12">
+  <meta name="description" content="Learn about event photography and recording consent at Ozark Production Services events.">
+  <title>Consent Page | Ozark Production Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body data-page="consent">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="nav-wrap">
+    <a class="brand" href="index.html" aria-label="Ozark Production Services home"><img src="assets/ops-logo.png" alt="Ozark Production Services Logo" class="nav-logo"></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="site-navigation" aria-label="Main navigation"><ul class="nav-links">
+      <li><a href="index.html" data-nav="home">Home</a></li><li><a href="about.html" data-nav="about">About Us</a></li><li><a href="services.html" data-nav="services">Services</a></li><li><a href="clients.html" data-nav="clients">Our Clients</a></li><li><a href="consent.html" data-nav="consent">Consent Page</a></li><li><a href="work.html" data-nav="work">Our Work</a></li>
+    </ul><a class="button button-small nav-cta" href="tel:4798663436">Call Us: 479-866-3436</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="consent-page-heading">
+      <div class="container" data-reveal><p class="eyebrow"><span class="eyebrow-line"></span> Event photography + recording</p><h1>Consent &amp; <span>media release.</span></h1><p>Review the information below and complete this sample form for your event organizer.</p></div>
+      <div class="cta-glow" aria-hidden="true"></div>
+    </section>
+    <section class="consent-form-section">
+      <div class="container consent-form-layout">
+        <div class="consent-form-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-line"></span> Before you submit</p>
+          <h2>Your comfort<br><span class="accent-text">comes first.</span></h2>
+          <p>Live events may be photographed, filmed, or recorded. Event organizers may use event media for event-related communications, promotion, and archives.</p>
+          <p>This sample release is a front-end demonstration only. It does not send or store your information, and it is not a substitute for the event organizer's official consent process. Please contact the organizer if you have questions about how media will be used or would prefer not to appear.</p>
+          <div class="consent-contact"><span class="status-dot"></span><p>Need help? Call Ozark Production Services at <a href="tel:4798663436">479-866-3436</a>.</p></div>
+        </div>
+        <form class="release-form" id="media-release-form" data-reveal>
+          <div class="form-heading"><p class="eyebrow"><span class="eyebrow-line"></span> Media release</p><h2>Share your details.</h2><p>Fields marked <span aria-hidden="true">*</span> are required.</p></div>
+          <div class="form-grid">
+            <div class="form-field"><label for="full-name">Full name <span aria-hidden="true">*</span></label><input id="full-name" name="fullName" type="text" autocomplete="name" required></div>
+            <div class="form-field"><label for="email">Email address <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+            <div class="form-field"><label for="phone">Phone number <span aria-hidden="true">*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" required></div>
+            <div class="form-field"><label for="event-name">Event name <span aria-hidden="true">*</span></label><input id="event-name" name="eventName" type="text" required></div>
+            <div class="form-field form-field-date"><label for="event-date">Event date <span aria-hidden="true">*</span></label><input id="event-date" name="eventDate" type="date" required></div>
+          </div>
+          <label class="consent-check" for="media-agreement"><input id="media-agreement" name="mediaAgreement" type="checkbox" required><span>I give permission for event organizers and their authorized partners to photograph or record me at the event listed above and use that media for event-related communications, promotion, and archival purposes.</span></label>
+          <p class="form-demo-note" id="form-demo-note">Demo only: your information is not sent or saved.</p>
+          <button class="button button-orange form-submit" type="submit">Submit consent <span aria-hidden="true">↗</span></button>
+          <p class="form-confirmation" id="consent-confirmation" role="status" aria-live="polite" tabindex="-1" hidden>Thank you. Your selection was completed in this preview; your details were not sent or stored. Please contact the event organizer to record consent for a real event.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main">
+    <div class="footer-brand"><img src="assets/ops-logo.png" alt="Ozark Production Services Logo" class="footer-logo"><p>Production that brings people together.</p></div>
+    <div class="footer-column"><h2>Explore</h2><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="clients.html">Our Clients</a></div>
+    <div class="footer-column"><h2>More</h2><a href="consent.html">Consent Page</a><a href="work.html">Our Work</a><span>Serving Northwest Arkansas</span><address class="footer-address">1100 Mallard Place<br>Suite C<br>Bentonville, AR 72212</address></div>
+    <div class="footer-column footer-contact"><h2>Let's talk</h2><a href="tel:4798663436">479-866-3436</a><span>Good events start with a conversation.</span></div>
+  </div><div class="container footer-bottom"><span>© <span data-current-year>2026</span> Ozark Production Services. All rights reserved.</span><span>Made for moments that matter.</span></div></footer>
+</body>
+</html>
