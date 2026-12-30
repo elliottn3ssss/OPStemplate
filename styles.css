@@ -51,6 +51,10 @@ h3 { font-size: clamp(1.4rem, 2.5vw, 1.85rem); }
 .button span { font-size: 1.15rem; line-height: 1; transition: transform .25s; }
 .button:hover span { transform: translate(3px, -2px); }
 .button-small { min-height: 42px; padding-inline: 18px; font-size: .8rem; white-space: nowrap; }
+.nav-cta { border-color: var(--purple-light); background: transparent; color: #e0cdf3; }
+.nav-cta:hover { border-color: var(--purple-light); background: rgba(91,46,145,.12); box-shadow: 0 8px 24px rgba(91,46,145,.16); }
+.button-cta-glass { border-color: rgba(124,77,188,.88); background: rgba(91,46,145,.72); color: #fff; backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); }
+.button-cta-glass:hover { border-color: var(--purple-light); background: rgba(91,46,145,.86); box-shadow: 0 12px 35px rgba(91,46,145,.3); }
 .button-outline { border-color: rgba(255, 255, 255, .45); background: rgba(14, 14, 18, .18); }
 .button-outline:hover { border-color: var(--purple-light); background: var(--purple); }
 .menu-toggle { display: none; }
