@@ -503,11 +503,11 @@ body.lightbox-open { overflow: hidden; }
   .brand { flex-basis: 60px; }
   .nav-logo { width: 60px; height: 60px; }
   .hero { min-height: calc(100svh - 68px); align-items: end; }
-  .home-hero { min-height: calc(100svh - 68px); }
+  .home-hero { min-height: calc(100svh - 68px); align-items: flex-start; }
   .hero-image { background-position: 57% center; }
   .hero-shade { background: linear-gradient(90deg, rgba(11,10,15,.82), rgba(11,10,15,.45)), linear-gradient(0deg, rgba(11,10,15,.86), rgba(11,10,15,.03) 80%); }
   .hero-content { padding-top: 100px; padding-bottom: 80px; }
-  .home-hero .hero-content { padding-block: 52px 66px; }
+  .home-hero .hero-content { padding-block: 24px 40px; }
   .eyebrow { margin-bottom: 19px; font-size: .64rem; letter-spacing: .12em; }
   .hero-content h1 { margin-bottom: 20px; font-size: clamp(3.25rem, 15vw, 5.4rem); }
   .home-hero .hero-content h1 { max-width: 100%; margin-bottom: 20px; font-size: clamp(2.65rem, 10.7vw, 4rem); }
